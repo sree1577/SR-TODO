@@ -26,12 +26,6 @@ A modern, feature-rich, and visually stunning To-Do application built with Next.
 - **UI Components**: Radix UI, Lucide Icons
 - **Type Checking**: TypeScript
 
-## 🚩 Why Choose This App?
-
-- **Productivity Superpowers**: Go beyond basic to-dos with voice, calendar, and timer features.
-- **Team Ready**: Built for both individuals and teams, with admin controls.
-- **Modern Stack**: Uses the latest React and Next.js features for speed and reliability.
-- **Customizable**: Easily extend or theme to fit your workflow.
 
 ## 🚀 Quick Start
 
@@ -43,8 +37,6 @@ A modern, feature-rich, and visually stunning To-Do application built with Next.
 2. **Install dependencies:**
    ```sh
    npm install --legacy-peer-deps
-   # or
-   pnpm install --shamefully-hoist
    ```
 3. **Run the app:**
    ```sh
@@ -60,14 +52,3 @@ A modern, feature-rich, and visually stunning To-Do application built with Next.
 - **Calendar & Filters**: Never miss a deadline, always stay organized.
 - **Admin Dashboard**: Manage users and tasks at scale.
 
-## 🤝 Contributing
-
-Pull requests are welcome! For major changes, please open an issue first to discuss what you would like to change.
-
-## 📄 License
-
-MIT
-
----
-
-> **Ready to take your productivity to the next level? Try this app today and experience the future of task management!**
